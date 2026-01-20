@@ -1,0 +1,79 @@
+### Test Finance Manager API Integration
+
+### Create a Pocket
+POST http://localhost:5287/api/pockets
+Content-Type: application/json
+
+{
+  "name": "Emergency Fund",
+  "description": "Monthly emergency savings",
+  "targetBalance": 10000,
+  "currentBalance": 2500,
+  "color": "#FF6B6B"
+}
+
+### Create Income
+POST http://localhost:5287/api/incomes
+Content-Type: application/json
+
+{
+  "amount": 3000,
+  "description": "Monthly salary",
+  "isRecurring": true,
+  "startDate": "2026-01-01"
+}
+
+### Create Spending
+POST http://localhost:5287/api/spendings
+Content-Type: application/json
+
+{
+  "amount": 500,
+  "description": "Grocery shopping",
+  "category": "Food",
+  "isRecurring": true,
+  "recurrenceFrequency": "Weekly",
+  "date": "2026-01-20"
+}
+
+### Create Savings Allocation
+POST http://localhost:5287/api/savings-allocations
+Content-Type: application/json
+
+{
+  "pocketId": 1,
+  "monthlyAmount": 500,
+  "isActive": true
+}
+
+### Create Goal
+POST http://localhost:5287/api/goals
+Content-Type: application/json
+
+{
+  "pocketId": 1,
+  "description": "Save $10,000 for emergency fund",
+  "targetAmount": 10000,
+  "targetDate": "2027-01-01"
+}
+
+### Get All Pockets
+GET http://localhost:5287/api/pockets
+
+### Get All Incomes
+GET http://localhost:5287/api/incomes
+
+### Get All Spendings
+GET http://localhost:5287/api/spendings
+
+### Get All Goals
+GET http://localhost:5287/api/goals
+
+### Get Monthly Income Total
+GET http://localhost:5287/api/incomes/monthly-total/calculate
+
+### Get Monthly Spending Total
+GET http://localhost:5287/api/spendings/monthly-total/calculate
+
+### Get Goals by Pocket
+GET http://localhost:5287/api/goals/pocket/1/estimate
