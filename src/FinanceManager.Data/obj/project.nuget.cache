@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "F9L3UojPpBZpT9Vuw7JKQ2SEaRRKJL2Hviq4K4jGBUTQMIhyUOE6cNIc4QRX89xsuZakSfLsRetpYWyphguW5g==",
+  "dgSpecHash": "U36WWivbD2wEOTkg0YPD1QdMoT28hEnA+ahmjE62oXbq99kZd+JEfeUJCTyf1BgbXLg8Q2gURuJkNBctPubF8w==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj",
+  "projectFilePath": "c:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Feri\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\Feri\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",
@@ -13,6 +13,7 @@
     "C:\\Users\\Feri\\.nuget\\packages\\microsoft.entityframeworkcore\\8.0.1\\microsoft.entityframeworkcore.8.0.1.nupkg.sha512",
     "C:\\Users\\Feri\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\8.0.1\\microsoft.entityframeworkcore.abstractions.8.0.1.nupkg.sha512",
     "C:\\Users\\Feri\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\8.0.1\\microsoft.entityframeworkcore.analyzers.8.0.1.nupkg.sha512",
+    "C:\\Users\\Feri\\.nuget\\packages\\microsoft.entityframeworkcore.inmemory\\8.0.1\\microsoft.entityframeworkcore.inmemory.8.0.1.nupkg.sha512",
     "C:\\Users\\Feri\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\8.0.1\\microsoft.entityframeworkcore.relational.8.0.1.nupkg.sha512",
     "C:\\Users\\Feri\\.nuget\\packages\\microsoft.entityframeworkcore.sqlserver\\8.0.1\\microsoft.entityframeworkcore.sqlserver.8.0.1.nupkg.sha512",
     "C:\\Users\\Feri\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\8.0.0\\microsoft.extensions.caching.abstractions.8.0.0.nupkg.sha512",

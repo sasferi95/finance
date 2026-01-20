@@ -6,7 +6,7 @@ import { Goal, CreateGoalRequest } from '../models/goal.model';
 describe('GoalService', () => {
   let service: GoalService;
   let httpMock: HttpTestingController;
-  const apiUrl = 'http://localhost:5000/api/goals';
+  const apiUrl = 'http://localhost:5287/api/goals';
 
   beforeEach(() => {
     TestBed.configureTestingModule({

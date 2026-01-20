@@ -7,7 +7,7 @@ import { Income, CreateIncomeRequest, UpdateIncomeRequest } from '../models/inco
   providedIn: 'root'
 })
 export class IncomeService {
-  private apiUrl = 'http://localhost:5000/api/incomes';
+  private apiUrl = 'http://localhost:5287/api/incomes';
 
   constructor(private http: HttpClient) {}
 

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj": {}
+    "c:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj": {
+    "c:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj",
+        "projectUniqueName": "c:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj",
         "projectName": "FinanceManager.Data",
-        "projectPath": "C:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj",
+        "projectPath": "c:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj",
         "packagesPath": "C:\\Users\\Feri\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\obj\\",
+        "outputPath": "c:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Feri\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -41,6 +41,10 @@
           "targetAlias": "net8.0",
           "dependencies": {
             "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
               "target": "Package",
               "version": "[8.0.1, )"
             },

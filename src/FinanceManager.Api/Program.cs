@@ -11,9 +11,20 @@ builder.Services.AddSwaggerGen();
 // Add DbContext
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection") 
     ?? "Server=(localdb)\\mssqllocaldb;Database=FinanceManagerDb;Trusted_Connection=true;";
-builder.Services.AddDbContext<FinanceManagerDbContext>(options =>
-    options.UseSqlServer(connectionString)
-);
+
+if (builder.Environment.IsDevelopment())
+{
+    // Use in-memory database for development to avoid SQL Server LocalDB setup
+    builder.Services.AddDbContext<FinanceManagerDbContext>(options =>
+        options.UseInMemoryDatabase("FinanceManagerDb")
+    );
+}
+else
+{
+    builder.Services.AddDbContext<FinanceManagerDbContext>(options =>
+        options.UseSqlServer(connectionString)
+    );
+}
 
 // Add CORS
 builder.Services.AddCors(options =>
@@ -42,7 +53,17 @@ app.UseCors("AllowAngular");
 using (var scope = app.Services.CreateScope())
 {
     var dbContext = scope.ServiceProvider.GetRequiredService<FinanceManagerDbContext>();
-    await dbContext.Database.MigrateAsync();
+    
+    if (dbContext.Database.IsRelational())
+    {
+        // Only run migrations for relational databases (SQL Server)
+        await dbContext.Database.MigrateAsync();
+    }
+    else
+    {
+        // For in-memory database, ensure it's created
+        await dbContext.Database.EnsureCreatedAsync();
+    }
 }
 
 // Map endpoints

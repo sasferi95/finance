@@ -7,7 +7,7 @@ import { Spending, CreateSpendingRequest, UpdateSpendingRequest } from '../model
   providedIn: 'root'
 })
 export class SpendingService {
-  private apiUrl = 'http://localhost:5000/api/spendings';
+  private apiUrl = 'http://localhost:5287/api/spendings';
 
   constructor(private http: HttpClient) {}
 

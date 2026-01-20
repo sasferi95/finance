@@ -7,7 +7,7 @@ import { Goal, CreateGoalRequest, UpdateGoalRequest } from '../models/goal.model
   providedIn: 'root'
 })
 export class GoalService {
-  private apiUrl = 'http://localhost:5000/api/goals';
+  private apiUrl = 'http://localhost:5287/api/goals';
 
   constructor(private http: HttpClient) {}
 

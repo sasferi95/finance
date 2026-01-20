@@ -7,7 +7,7 @@ import { Pocket, CreatePocketRequest, UpdatePocketRequest } from '../models/pock
   providedIn: 'root'
 })
 export class PocketService {
-  private apiUrl = 'http://localhost:5000/api/pockets';
+  private apiUrl = 'http://localhost:5287/api/pockets';
 
   constructor(private http: HttpClient) {}
 

@@ -472,6 +472,22 @@
           "build/net8.0/Microsoft.EntityFrameworkCore.Design.props": {}
         }
       },
+      "Microsoft.EntityFrameworkCore.InMemory/8.0.1": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "8.0.1"
+        },
+        "compile": {
+          "lib/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.EntityFrameworkCore.Relational/8.0.1": {
         "type": "package",
         "dependencies": {
@@ -1577,6 +1593,7 @@
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "Microsoft.EntityFrameworkCore": "8.0.1",
+          "Microsoft.EntityFrameworkCore.InMemory": "8.0.1",
           "Microsoft.EntityFrameworkCore.SqlServer": "8.0.1"
         },
         "compile": {
@@ -2313,6 +2330,20 @@
         "lib/net8.0/Microsoft.EntityFrameworkCore.Design.xml",
         "microsoft.entityframeworkcore.design.8.0.1.nupkg.sha512",
         "microsoft.entityframeworkcore.design.nuspec"
+      ]
+    },
+    "Microsoft.EntityFrameworkCore.InMemory/8.0.1": {
+      "sha512": "5tnwnCekLhXv9AKkE/TXOx2tGnLePgxXYlfBXLOLg/JEr8C5MxdSnWDNosnUm81KsD3bskzi59AZjioWX+tA5g==",
+      "type": "package",
+      "path": "microsoft.entityframeworkcore.inmemory/8.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "lib/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll",
+        "lib/net8.0/Microsoft.EntityFrameworkCore.InMemory.xml",
+        "microsoft.entityframeworkcore.inmemory.8.0.1.nupkg.sha512",
+        "microsoft.entityframeworkcore.inmemory.nuspec"
       ]
     },
     "Microsoft.EntityFrameworkCore.Relational/8.0.1": {
@@ -4451,11 +4482,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Api\\FinanceManager.Api.csproj",
+      "projectUniqueName": "c:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Api\\FinanceManager.Api.csproj",
       "projectName": "FinanceManager.Api",
-      "projectPath": "C:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Api\\FinanceManager.Api.csproj",
+      "projectPath": "c:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Api\\FinanceManager.Api.csproj",
       "packagesPath": "C:\\Users\\Feri\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Api\\obj\\",
+      "outputPath": "c:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Api\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Feri\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -4472,8 +4503,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj": {
-              "projectPath": "C:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj"
+            "c:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj": {
+              "projectPath": "c:\\Users\\Feri\\source\\repos\\FinanceManager\\src\\FinanceManager.Data\\FinanceManager.Data.csproj"
             }
           }
         }
