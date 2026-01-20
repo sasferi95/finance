@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E146FB5A-56C2-4796-B7E6-CB8ACA9DFDDA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceManager.Api", "src\FinanceManager.Api\FinanceManager.Api.csproj", "{15147383-B2F5-4A5B-AA11-349BF08EE3A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceManager.Data", "src\FinanceManager.Data\FinanceManager.Data.csproj", "{5FECFB59-EFFA-446C-A816-7875ADB13B20}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15147383-B2F5-4A5B-AA11-349BF08EE3A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15147383-B2F5-4A5B-AA11-349BF08EE3A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15147383-B2F5-4A5B-AA11-349BF08EE3A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15147383-B2F5-4A5B-AA11-349BF08EE3A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5FECFB59-EFFA-446C-A816-7875ADB13B20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FECFB59-EFFA-446C-A816-7875ADB13B20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FECFB59-EFFA-446C-A816-7875ADB13B20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FECFB59-EFFA-446C-A816-7875ADB13B20}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{15147383-B2F5-4A5B-AA11-349BF08EE3A7} = {E146FB5A-56C2-4796-B7E6-CB8ACA9DFDDA}
+		{5FECFB59-EFFA-446C-A816-7875ADB13B20} = {E146FB5A-56C2-4796-B7E6-CB8ACA9DFDDA}
+	EndGlobalSection
+EndGlobal

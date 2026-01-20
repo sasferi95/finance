@@ -1,0 +1,12 @@
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\bin\Debug\net8.0\FinanceManager.Data.deps.json
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\bin\Debug\net8.0\FinanceManager.Data.dll
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\bin\Debug\net8.0\FinanceManager.Data.pdb
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\obj\Debug\net8.0\FinanceManager.Data.csproj.AssemblyReference.cache
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\obj\Debug\net8.0\FinanceManager.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\obj\Debug\net8.0\FinanceManager.Data.AssemblyInfoInputs.cache
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\obj\Debug\net8.0\FinanceManager.Data.AssemblyInfo.cs
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\obj\Debug\net8.0\FinanceManager.Data.csproj.CoreCompileInputs.cache
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\obj\Debug\net8.0\FinanceManager.Data.dll
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\obj\Debug\net8.0\refint\FinanceManager.Data.dll
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\obj\Debug\net8.0\FinanceManager.Data.pdb
+C:\Users\Feri\source\repos\FinanceManager\src\FinanceManager.Data\obj\Debug\net8.0\ref\FinanceManager.Data.dll

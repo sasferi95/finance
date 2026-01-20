@@ -1,0 +1,73 @@
+.dashboard-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #1976d2;
+}
+
+.error-message {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+
+  mat-card {
+    mat-card-header {
+      margin-bottom: 10px;
+    }
+
+    .stat-value {
+      font-size: 28px;
+      font-weight: 600;
+      color: #1976d2;
+
+      &.positive {
+        color: #2e7d32;
+      }
+
+      &.negative {
+        color: #c62828;
+      }
+    }
+  }
+}
+
+.pockets-section {
+  .pocket-item {
+    margin-bottom: 20px;
+
+    .pocket-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 14px;
+
+      .pocket-name {
+        font-weight: 600;
+      }
+
+      .pocket-balance {
+        color: #666;
+      }
+    }
+  }
+
+  .loading,
+  .no-data {
+    text-align: center;
+    padding: 20px;
+    color: #999;
+  }
+}
