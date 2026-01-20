@@ -1,0 +1,130 @@
+.page-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #1976d2;
+}
+
+.form-section {
+  margin-bottom: 30px;
+
+  .goal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    mat-form-field {
+      width: 100%;
+    }
+
+    .button-group {
+      display: flex;
+      gap: 10px;
+      margin-top: 15px;
+    }
+  }
+}
+
+.list-section {
+  .goals-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+
+    .goal-card {
+      transition: all 0.3s ease;
+      border-left: 4px solid #1976d2;
+
+      &.completed {
+        border-left-color: #2ecc71;
+        opacity: 0.8;
+      }
+
+      &:hover {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      }
+
+      mat-card-header {
+        margin-bottom: 15px;
+
+        .goal-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 10px;
+
+          .completed-badge {
+            color: #2ecc71;
+            font-size: 28px;
+          }
+        }
+
+        .pocket-ref {
+          font-size: 12px;
+          color: #999;
+          margin-top: 5px;
+        }
+      }
+
+      .goal-amounts {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 10px;
+        font-size: 14px;
+
+        .target {
+          font-weight: 600;
+        }
+
+        .completion {
+          color: #1976d2;
+
+          &.completed {
+            color: #2ecc71;
+            font-weight: 600;
+          }
+        }
+      }
+
+      .goal-timeline {
+        font-size: 12px;
+        color: #666;
+        margin-top: 10px;
+
+        .estimated {
+          display: block;
+        }
+
+        .completed-date {
+          display: block;
+          color: #2ecc71;
+          font-weight: 600;
+        }
+      }
+
+      mat-card-footer {
+        display: flex;
+        gap: 10px;
+        margin-top: 15px;
+      }
+    }
+  }
+
+  .loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    gap: 10px;
+  }
+
+  .no-data {
+    text-align: center;
+    padding: 40px;
+    color: #999;
+  }
+}

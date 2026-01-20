@@ -1,0 +1,88 @@
+<div class="page-container">
+  <h1>Savings Pockets</h1>
+
+  <div class="form-section">
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>{{ editingId ? 'Edit Pocket' : 'Create New Pocket' }}</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <form [formGroup]="form" (ngSubmit)="onSubmit()" class="pocket-form">
+          <mat-form-field>
+            <mat-label>Pocket Name</mat-label>
+            <input matInput formControlName="name" placeholder="e.g., Vacation Fund" />
+          </mat-form-field>
+
+          <mat-form-field>
+            <mat-label>Description</mat-label>
+            <input matInput formControlName="description" placeholder="What is this pocket for?" />
+          </mat-form-field>
+
+          <mat-form-field>
+            <mat-label>Target Amount</mat-label>
+            <input matInput type="number" formControlName="targetBalance" placeholder="5000" step="100" />
+          </mat-form-field>
+
+          <div class="color-picker">
+            <label>Color:</label>
+            <div class="color-options">
+              <button
+                *ngFor="let color of colors"
+                type="button"
+                class="color-button"
+                [style.background-color]="color"
+                [class.selected]="form.get('color')?.value === color"
+                (click)="form.get('color')?.setValue(color)"
+                [title]="color"
+              ></button>
+            </div>
+          </div>
+
+          <div class="button-group">
+            <button mat-raised-button color="primary" type="submit" [disabled]="!form.valid">
+              {{ getSubmitButtonText() }}
+            </button>
+            <button mat-stroked-button type="button" (click)="cancel()" *ngIf="editingId">Cancel</button>
+          </div>
+        </form>
+      </mat-card-content>
+    </mat-card>
+  </div>
+
+  <div class="list-section">
+    <div *ngIf="isLoading" class="loading">
+      <mat-spinner diameter="40"></mat-spinner>
+      Loading pockets...
+    </div>
+    <div *ngIf="!isLoading && pockets.length === 0" class="no-data">No pockets yet. Create one to start saving!</div>
+
+    <div *ngIf="!isLoading && pockets.length > 0" class="pockets-grid">
+      <mat-card *ngFor="let pocket of pockets" class="pocket-card" [style.border-left]="'5px solid ' + pocket.color">
+        <mat-card-header>
+          <mat-card-title [style.color]="pocket.color">{{ pocket.name }}</mat-card-title>
+          <div class="pocket-description">{{ pocket.description }}</div>
+        </mat-card-header>
+        <mat-card-content>
+          <div class="pocket-balance">
+            <span class="current">{{ pocket.currentBalance | currency }}</span>
+            <span class="target">/ {{ pocket.targetBalance | currency }}</span>
+          </div>
+          <mat-progress-bar
+            mode="determinate"
+            [value]="getPocketProgress(pocket)"
+            [color]="getPocketProgress(pocket) >= 100 ? 'accent' : 'primary'"
+          ></mat-progress-bar>
+          <div class="progress-text">{{ getPocketProgress(pocket) | number: '1.0-0' }}% complete</div>
+        </mat-card-content>
+        <mat-card-footer>
+          <button mat-icon-button color="accent" (click)="edit(pocket)" title="Edit">
+            <mat-icon>edit</mat-icon>
+          </button>
+          <button mat-icon-button color="warn" (click)="delete(pocket.id)" title="Delete">
+            <mat-icon>delete</mat-icon>
+          </button>
+        </mat-card-footer>
+      </mat-card>
+    </div>
+  </div>
+</div>

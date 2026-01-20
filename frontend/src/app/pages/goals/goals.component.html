@@ -1,0 +1,90 @@
+<div class="page-container">
+  <h1>Financial Goals</h1>
+
+  <div class="form-section">
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>{{ editingId ? 'Edit Goal' : 'Create New Goal' }}</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <form [formGroup]="form" (ngSubmit)="onSubmit()" class="goal-form">
+          <mat-form-field>
+            <mat-label>Select Pocket</mat-label>
+            <mat-select formControlName="pocketId">
+              <mat-option *ngFor="let pocket of pockets" [value]="pocket.id">{{ pocket.name }}</mat-option>
+            </mat-select>
+          </mat-form-field>
+
+          <mat-form-field>
+            <mat-label>Goal Description</mat-label>
+            <input matInput formControlName="description" placeholder="e.g., Save for summer vacation" />
+          </mat-form-field>
+
+          <mat-form-field>
+            <mat-label>Target Amount</mat-label>
+            <input matInput type="number" formControlName="targetAmount" placeholder="2000" step="100" />
+          </mat-form-field>
+
+          <mat-form-field>
+            <mat-label>Target Date (Optional)</mat-label>
+            <input matInput type="date" formControlName="targetDate" />
+          </mat-form-field>
+
+          <div class="button-group">
+            <button mat-raised-button color="primary" type="submit" [disabled]="!form.valid">
+              {{ getSubmitButtonText() }}
+            </button>
+            <button mat-stroked-button type="button" (click)="cancel()" *ngIf="editingId">Cancel</button>
+          </div>
+        </form>
+      </mat-card-content>
+    </mat-card>
+  </div>
+
+  <div class="list-section">
+    <div *ngIf="isLoading" class="loading">
+      <mat-spinner diameter="40"></mat-spinner>
+      Loading goals...
+    </div>
+    <div *ngIf="!isLoading && goals.length === 0" class="no-data">No goals yet. Create one to stay motivated!</div>
+
+    <div *ngIf="!isLoading && goals.length > 0" class="goals-list">
+      <mat-card *ngFor="let goal of goals" class="goal-card" [class.completed]="isGoalCompleted(goal)">
+        <mat-card-header>
+          <div class="goal-header">
+            <mat-card-title>{{ goal.description }}</mat-card-title>
+            <mat-icon *ngIf="isGoalCompleted(goal)" class="completed-badge">check_circle</mat-icon>
+          </div>
+          <div class="pocket-ref">Pocket: <strong>{{ getPocketName(goal.pocketId) }}</strong></div>
+        </mat-card-header>
+        <mat-card-content>
+          <div class="goal-amounts">
+            <span class="target">Target: {{ goal.targetAmount | currency }}</span>
+            <span class="completion" [class.completed]="getGoalProgress(goal) >= 100">
+              {{ getGoalProgress(goal) | number: '1.0-0' }}% Complete
+            </span>
+          </div>
+          <mat-progress-bar
+            mode="determinate"
+            [value]="getGoalProgress(goal)"
+            [color]="getGoalProgress(goal) >= 100 ? 'accent' : 'primary'"
+          ></mat-progress-bar>
+          <div class="goal-timeline" *ngIf="!isGoalCompleted(goal)">
+            <span class="estimated">Est. Fulfillment: {{ getEstimatedDate(goal) }}</span>
+          </div>
+          <div class="goal-timeline" *ngIf="isGoalCompleted(goal)">
+            <span class="completed-date">Completed on: {{ goal.completedAt | date: 'short' }}</span>
+          </div>
+        </mat-card-content>
+        <mat-card-footer>
+          <button mat-icon-button color="accent" (click)="edit(goal)" title="Edit">
+            <mat-icon>edit</mat-icon>
+          </button>
+          <button mat-icon-button color="warn" (click)="delete(goal.id)" title="Delete">
+            <mat-icon>delete</mat-icon>
+          </button>
+        </mat-card-footer>
+      </mat-card>
+    </div>
+  </div>
+</div>
